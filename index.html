@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Mamgai — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="bar"></div>
+
+<!-- ─── NAV ─── -->
+<nav id="nav">
+  <a href="#hero" class="n-logo">
+    <div class="n-mark">AM</div>
+    Abhishek Mamgai
+  </a>
+  <div class="n-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#hackathons">Hackathons</a>
+    <a href="#connect">Connect</a>
+  </div>
+  <div class="n-ctas">
+    <a href="https://github.com/Abhishek-Mamgai" target="_blank" class="nb nb-g">GitHub</a>
+    <a href="mailto:abhishek_mamgai24@mru.ac.in" class="nb nb-s">
+      Email me
+      <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+  <button class="hbg" id="hbg"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob" id="mob">
+  <a href="#about"    onclick="cm()">About</a>
+  <a href="#projects" onclick="cm()">Projects</a>
+  <a href="#hackathons" onclick="cm()">Hackathons</a>
+  <a href="#connect"  onclick="cm()">Connect</a>
+</div>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-mesh"></div>
+  <div class="hero-dots"></div>
+  <div class="W">
+    <div class="hero-inner">
+
+      <div class="avail">
+        <div class="avail-dot"></div>
+        Open to internships · B.Tech CSE AI/ML · Manav Rachna University
+      </div>
+
+      <h1 class="hero-h">
+        <div class="line"><span>Hi, I'm Abhishek</span></div>
+        <div class="line"><span>Mamgai.</span></div>
+      </h1>
+
+      <div class="typed-row">
+        <span class="pr">$</span>
+        <span id="typed"></span><span class="bl">_</span>
+      </div>
+
+      <p class="hero-sub">
+        CS undergrad specializing in <strong>AI &amp; Machine Learning</strong>.<br>
+        I build intelligent systems and clean web apps — currently in
+        4th semester at <strong>Manav Rachna University</strong>.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#projects" class="cta-p">
+          View my work
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#connect" class="cta-s">Get in touch</a>
+      </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about" class="S">
+  <div class="W">
+    <div class="eyebrow rv">about</div>
+    <h2 class="sh rv">A little about me</h2>
+    <p class="sp rv">Who I am, what I build, and where I'm headed.</p>
+
+    <div class="about-g">
+      <div class="about-copy">
+        <p class="rv">I'm <strong>Abhishek Mamgai</strong>, a Computer Science student at <strong>Manav Rachna University</strong>, 4th semester, specializing in <strong>Artificial Intelligence and Machine Learning</strong>.</p>
+        <p class="rv d1">I'm passionate about the intersection of intelligent systems and real software. Whether training a model, building a REST API, or designing a clean UI — I care about doing it right: readable code, thoughtful design, real outcomes.</p>
+        <p class="rv d2">I grind <strong>Data Structures &amp; Algorithms</strong> every day on LeetCode. Fundamentals first — always.</p>
+        <div class="callout rv d3">
+          <strong>Available for internships</strong> in AI/ML or Full Stack development. Let's build something great — reach me at <strong>abhishek_mamgai24@mru.ac.in</strong>
+        </div>
+        <div class="sk-wrap">
+          <div class="sk-row rv d1">
+            <div class="sk-lbl">Languages</div>
+            <div class="pills">
+              <span class="pill pb">Python</span>
+              <span class="pill pb">C++</span>
+              <span class="pill pb">JavaScript</span>
+              <span class="pill pb">HTML / CSS</span>
+            </div>
+          </div>
+          <div class="sk-row rv d2">
+            <div class="sk-lbl">AI / ML</div>
+            <div class="pills">
+              <span class="pill pg">TensorFlow</span>
+              <span class="pill pg">PyTorch</span>
+              <span class="pill pg">Scikit-learn</span>
+              <span class="pill pg">Pandas</span>
+              <span class="pill pg">NumPy</span>
+            </div>
+          </div>
+          <div class="sk-row rv d3">
+            <div class="sk-lbl">Web &amp; Tools</div>
+            <div class="pills">
+              <span class="pill pk">React</span>
+              <span class="pill pk">Node.js</span>
+              <span class="pill pk">MongoDB</span>
+              <span class="pill pk">Git</span>
+              <span class="pill pk">Linux</span>
+              <span class="pill pk">Jupyter</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rv d2">
+        <div class="pcard">
+          <div class="pcard-top">
+            <div class="pcard-row1">
+              <div class="pcard-ava">AM</div>
+              <div>
+                <div class="pcard-nm">Abhishek Mamgai</div>
+                <div class="pcard-rl">B.Tech CSE · AI/ML</div>
+              </div>
+            </div>
+            <div class="pcard-badge">
+              <div class="pcard-badge-dot"></div>
+              Open to internships
+            </div>
+          </div>
+          <div class="pcard-rows">
+            <div class="pr-row"><span class="pr-k">University</span><span class="pr-v">Manav Rachna University</span></div>
+            <div class="pr-row"><span class="pr-k">Semester</span><span class="pr-v">4th · 2nd Year</span></div>
+            <div class="pr-row"><span class="pr-k">Projects</span><span class="pr-v"><span data-count="5">0</span>+ Published</span></div>
+            <div class="pr-row"><span class="pr-k">Hackathons</span><span class="pr-v"><span data-count="3">0</span>+ Attended</span></div>
+            <div class="pr-row"><span class="pr-k">Graduating</span><span class="pr-v">2028</span></div>
+            <div class="pr-row"><span class="pr-k">Location</span><span class="pr-v">India 🇮🇳</span></div>
+            <div class="pr-row"><span class="pr-k">Email</span><span class="pr-v" style="font-size:11px">abhishek_mamgai24@mru.ac.in</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROJECTS ─── -->
+<section id="projects" class="S alt">
+  <div class="W">
+    <div class="eyebrow rv">projects</div>
+    <h2 class="sh rv">Things I've built</h2>
+    <p class="sp rv">Real projects, real code — from sign language translation to campus marketplaces.</p>
+
+    <div class="pgrid">
+
+      <!-- Featured: Kinetic Vision -->
+      <div class="pc feat rv">
+        <!-- Custom SVG mockup inspired by the actual app screenshots -->
+        <div class="feat-vis" style="background:linear-gradient(135deg,#0f0a1e 0%,#1a0a2e 100%);padding:0;overflow:hidden;position:relative;">
+          <!-- top bar -->
+          <div style="position:absolute;top:0;left:0;right:0;height:44px;background:rgba(255,255,255,0.04);border-bottom:1px solid rgba(255,255,255,0.08);display:flex;align-items:center;padding:0 16px;gap:10px;z-index:3;">
+            <span style="font-size:14px;">🖐️</span>
+            <span style="font-size:11px;font-weight:700;color:#a78bfa;letter-spacing:.5px;">Kinetic Vision</span>
+            <div style="margin-left:auto;display:flex;gap:6px;">
+              <div style="padding:3px 10px;border-radius:99px;border:1px solid rgba(167,139,250,0.3);font-size:9px;font-weight:600;color:rgba(167,139,250,0.5);letter-spacing:.5px;">ISL</div>
+              <div style="padding:3px 10px;border-radius:99px;background:#7c3aed;font-size:9px;font-weight:700;color:#fff;letter-spacing:.5px;">ASL</div>
+            </div>
+          </div>
+          <!-- camera feed area -->
+          <div style="position:absolute;top:44px;left:0;right:0;bottom:80px;background:#0a0a0a;display:flex;align-items:center;justify-content:center;overflow:hidden;">
+            <!-- hand silhouette with landmark dots -->
+            <svg viewBox="0 0 220 200" style="width:75%;opacity:.92;" fill="none">
+              <!-- palm -->
+              <ellipse cx="110" cy="135" rx="42" ry="36" fill="#8B5E3C" opacity=".8"/>
+              <!-- thumb -->
+              <path d="M72 130 Q58 118 62 100 Q66 85 76 90 Q84 95 82 115" fill="#8B5E3C" opacity=".8"/>
+              <!-- index finger -->
+              <path d="M90 100 Q88 72 92 52 Q96 36 104 38 Q112 40 110 58 Q108 76 106 100" fill="#8B5E3C" opacity=".8"/>
+              <!-- middle finger -->
+              <path d="M108 98 Q108 68 112 46 Q116 28 124 30 Q132 32 130 52 Q128 70 124 98" fill="#8B5E3C" opacity=".8"/>
+              <!-- ring - bent into "F" shape -->
+              <path d="M126 102 Q130 85 134 75 Q138 66 142 70 Q146 74 140 86 Q136 96 132 106" fill="#8B5E3C" opacity=".8"/>
+              <!-- pinky -->
+              <path d="M142 112 Q148 98 152 90 Q156 82 160 86 Q164 90 158 100 Q154 108 148 116" fill="#8B5E3C" opacity=".8"/>
+              <!-- landmark dots -->
+              <g fill="#c084fc" opacity=".95">
+                <!-- wrist -->
+                <circle cx="110" cy="160" r="3.5"/>
+                <!-- thumb -->
+                <circle cx="68" cy="108" r="3"/><circle cx="72" cy="94" r="3"/>
+                <!-- index -->
+                <circle cx="92" cy="78" r="3"/><circle cx="94" cy="60" r="3"/><circle cx="96" cy="44" r="3"/>
+                <!-- middle -->
+                <circle cx="112" cy="74" r="3"/><circle cx="114" cy="55" r="3"/><circle cx="116" cy="36" r="3"/>
+                <!-- ring -->
+                <circle cx="133" cy="80" r="3"/><circle cx="137" cy="70" r="3"/>
+                <!-- pinky -->
+                <circle cx="150" cy="96" r="3"/><circle cx="154" cy="87" r="3"/>
+                <!-- palm landmarks -->
+                <circle cx="85" cy="118" r="3"/><circle cx="110" cy="115" r="3"/><circle cx="132" cy="118" r="3"/>
+              </g>
+              <!-- animated pulse on wrist -->
+              <circle cx="110" cy="160" r="7" fill="none" stroke="#c084fc" stroke-width="1.2" opacity=".4">
+                <animate attributeName="r" values="7;14;7" dur="2s" repeatCount="indefinite"/>
+                <animate attributeName="opacity" values=".4;0;.4" dur="2s" repeatCount="indefinite"/>
+              </circle>
+            </svg>
+            <!-- REC badge -->
+            <div style="position:absolute;top:10px;left:12px;display:flex;align-items:center;gap:5px;font-size:9px;font-weight:700;color:#fff;">
+              <div style="width:6px;height:6px;border-radius:50%;background:#ef4444;animation:recPulse 1.2s infinite;"></div>REC
+            </div>
+            <!-- ms badge -->
+            <div style="position:absolute;bottom:8px;right:10px;font-family:'JetBrains Mono',monospace;font-size:9px;color:rgba(255,255,255,0.4);">239.6 ms</div>
+          </div>
+          <!-- bottom stats bar -->
+          <div style="position:absolute;bottom:0;left:0;right:0;height:80px;background:rgba(255,255,255,0.03);border-top:1px solid rgba(255,255,255,0.08);padding:10px 16px;z-index:3;">
+            <div style="font-size:9px;font-weight:600;color:rgba(167,139,250,0.6);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:7px;">Model Confidence</div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <div style="flex:1;height:4px;background:rgba(255,255,255,0.1);border-radius:2px;overflow:hidden;">
+                <div style="height:100%;width:100%;background:linear-gradient(90deg,#7c3aed,#a78bfa);border-radius:2px;animation:confBar 2.5s ease-in-out infinite alternate;"></div>
+              </div>
+              <span style="font-size:14px;font-weight:800;color:#fff;font-family:'JetBrains Mono',monospace;">100%</span>
+            </div>
+            <div style="margin-top:7px;display:flex;gap:8px;">
+              <div style="padding:2px 8px;background:rgba(124,58,237,0.25);border:1px solid rgba(167,139,250,0.3);border-radius:4px;font-size:9px;font-weight:700;color:#c084fc;">F — 100%</div>
+              <div style="padding:2px 8px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:4px;font-size:9px;color:rgba(255,255,255,0.3);">W — 0%</div>
+              <div style="padding:2px 8px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:4px;font-size:9px;color:rgba(255,255,255,0.3);">O — 0%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feat-body">
+          <div class="p-eye"><div class="p-dot"></div>Featured · 01</div>
+          <div class="pt">Kinetic Vision</div>
+          <p class="pd">
+            A real-time <strong style="color:var(--ink2)">sign language to text</strong> translation system using computer vision and hand landmark detection. Detects 21 hand keypoints per frame via MediaPipe, feeds them into a trained ML classifier, and outputs text — live, at ~240ms latency.
+            <br><br>
+            Currently supports <strong style="color:var(--ink2)">ASL (American Sign Language)</strong> with <strong style="color:var(--ink2)">ISL (Indian Sign Language)</strong> integration actively in development. Bridges communication for the hearing-impaired community.
+          </p>
+          <div style="display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap;">
+            <div style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;background:rgba(22,163,74,0.07);border:1px solid rgba(22,163,74,0.18);border-radius:6px;font-size:11.5px;font-weight:600;color:var(--green);">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><circle cx="5" cy="5" r="4" fill="currentColor" opacity=".3"/><circle cx="5" cy="5" r="2" fill="currentColor"/></svg>
+              ASL Live
+            </div>
+            <div style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;background:rgba(217,119,6,0.07);border:1px solid rgba(217,119,6,0.18);border-radius:6px;font-size:11.5px;font-weight:600;color:var(--amber);">
+              ISL — Coming Soon
+            </div>
+          </div>
+          <div class="ptags">
+            <span class="ptag t-g">Python</span>
+            <span class="ptag t-v">MediaPipe</span>
+            <span class="ptag t-g">TensorFlow</span>
+            <span class="ptag t-v">OpenCV</span>
+            <span class="ptag t-b">React</span>
+            <span class="ptag t-k">FastAPI</span>
+          </div>
+          <div class="pl">
+            <a href="https://github.com/Abhishek-Mamgai/kinetcvision" target="_blank" class="plk">
+              <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              View on GitHub
+            </a>
+            <a href="https://abhishek-mamgai.github.io/kinetcvision/" target="_blank" class="plk">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- P2: FoodConnect -->
+      <div class="pc rv d1">
+        <!-- Mini app mockup -->
+        <div style="background:linear-gradient(135deg,#f0fdf4 0%,#dcfce7 100%);border-radius:var(--r12);padding:20px;margin-bottom:22px;border:1px solid rgba(22,163,74,0.15);position:relative;overflow:hidden;">
+          <!-- Nav bar -->
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div style="width:22px;height:22px;background:#16a34a;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:10px;">🥬</div>
+              <span style="font-size:11px;font-weight:800;color:#14532d;letter-spacing:-.2px;">FoodConnect</span>
+            </div>
+            <div style="padding:4px 10px;background:#16a34a;border-radius:99px;font-size:9px;font-weight:700;color:#fff;">Get Started</div>
+          </div>
+          <!-- Hero copy -->
+          <div style="margin-bottom:12px;">
+            <div style="font-size:9px;font-weight:600;color:#16a34a;margin-bottom:4px;">Fighting food waste, feeding communities</div>
+            <div style="font-size:13px;font-weight:800;color:#14532d;line-height:1.2;letter-spacing:-.4px;">Give Food a<br><span style="color:#16a34a;">Second Life</span></div>
+          </div>
+          <!-- Flow diagram (from screenshot) -->
+          <div style="display:flex;align-items:center;gap:6px;margin-top:10px;">
+            <div style="flex:1;background:#fff;border:1px solid #bbf7d0;border-radius:8px;padding:8px 6px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.05);">
+              <div style="font-size:14px;margin-bottom:2px;">🏪</div>
+              <div style="font-size:8px;font-weight:700;color:#14532d;">Donor</div>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;">
+              <div style="width:1px;height:8px;background:#bbf7d0;"></div>
+              <div style="width:5px;height:5px;border-radius:50%;background:#16a34a;animation:fcDot 1.4s ease-in-out infinite;"></div>
+              <div style="width:1px;height:8px;background:#bbf7d0;"></div>
+            </div>
+            <div style="flex:1;background:#fefce8;border:1px solid #fef08a;border-radius:8px;padding:8px 6px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.05);">
+              <div style="font-size:14px;margin-bottom:2px;">🚛</div>
+              <div style="font-size:8px;font-weight:700;color:#14532d;">Volunteer</div>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:2px;">
+              <div style="width:1px;height:8px;background:#bbf7d0;"></div>
+              <div style="width:5px;height:5px;border-radius:50%;background:#16a34a;animation:fcDot 1.4s ease-in-out .5s infinite;"></div>
+              <div style="width:1px;height:8px;background:#bbf7d0;"></div>
+            </div>
+            <div style="flex:1;background:#eff6ff;border:1px solid #bfdbfe;border-radius:8px;padding:8px 6px;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.05);">
+              <div style="font-size:14px;margin-bottom:2px;">🏠</div>
+              <div style="font-size:8px;font-weight:700;color:#14532d;">NGO</div>
+            </div>
+          </div>
+          <!-- live notification chip -->
+          <div style="position:absolute;top:12px;right:12px;background:#fff;border:1px solid #bbf7d0;border-radius:6px;padding:4px 8px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;align-items:center;gap:5px;">
+            <span style="font-size:10px;">📦</span>
+            <div>
+              <div style="font-size:8px;font-weight:700;color:#14532d;">New Donation</div>
+              <div style="font-size:7px;color:#6b7280;">12 meals · just now</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-eye"><div class="p-dot" style="background:var(--green);box-shadow:0 0 0 3px var(--green-l);"></div>Project 02</div>
+        <div class="pt">FoodConnect</div>
+        <p class="pd">A social impact platform that bridges the gap between <strong style="color:var(--ink2)">surplus food donors</strong> and <strong style="color:var(--ink2)">NGOs feeding communities</strong>. Users can register as donors, volunteers for pickup &amp; delivery, or NGO recipients — fighting food waste while feeding the hungry.</p>
+        <div class="ptags">
+          <span class="ptag t-b">React</span>
+          <span class="ptag t-b">JavaScript</span>
+          <span class="ptag t-g">Node.js</span>
+          <span class="ptag t-k">HTML / CSS</span>
+        </div>
+        <div class="pl">
+          <a href="https://github.com/Abhishek-Mamgai/trial4" target="_blank" class="plk"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+          <a href="https://abhishek-mamgai.github.io/trial4/" target="_blank" class="plk"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Live Demo</a>
+        </div>
+      </div>
+
+      <!-- P3: CampusCart -->
+      <div class="pc rv d2">
+        <!-- CampusCart mini mockup -->
+        <div style="background:linear-gradient(135deg,#eff6ff 0%,#e0e7ff 100%);border-radius:var(--r12);padding:20px;margin-bottom:22px;border:1px solid rgba(26,86,255,0.12);position:relative;overflow:hidden;">
+          <!-- Top bar -->
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div style="width:22px;height:22px;background:var(--blue);border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:10px;">🛒</div>
+              <span style="font-size:11px;font-weight:800;color:#1e3a5f;letter-spacing:-.2px;">CampusCart</span>
+            </div>
+            <div style="padding:4px 10px;background:var(--blue);border-radius:99px;font-size:9px;font-weight:700;color:#fff;">List Item</div>
+          </div>
+          <!-- Tagline -->
+          <div style="margin-bottom:14px;">
+            <div style="font-size:9px;font-weight:600;color:var(--blue);margin-bottom:4px;">Your campus marketplace</div>
+            <div style="font-size:13px;font-weight:800;color:#1e3a5f;line-height:1.2;letter-spacing:-.4px;">Buy · Sell ·<br><span style="color:var(--blue);">Rent</span></div>
+          </div>
+          <!-- Product cards grid -->
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
+            <div style="background:#fff;border:1px solid #dbeafe;border-radius:8px;padding:8px;box-shadow:0 2px 6px rgba(0,0,0,.04);">
+              <div style="font-size:16px;text-align:center;margin-bottom:4px;">📚</div>
+              <div style="font-size:8px;font-weight:700;color:#1e3a5f;">DSA Textbook</div>
+              <div style="font-size:7.5px;color:#6b7280;">₹250 · Sale</div>
+            </div>
+            <div style="background:#fff;border:1px solid #dbeafe;border-radius:8px;padding:8px;box-shadow:0 2px 6px rgba(0,0,0,.04);">
+              <div style="font-size:16px;text-align:center;margin-bottom:4px;">🖥️</div>
+              <div style="font-size:8px;font-weight:700;color:#1e3a5f;">Monitor 24"</div>
+              <div style="font-size:7.5px;color:#6b7280;">₹150/mo · Rent</div>
+            </div>
+            <div style="background:#fff;border:1px solid #dbeafe;border-radius:8px;padding:8px;box-shadow:0 2px 6px rgba(0,0,0,.04);">
+              <div style="font-size:16px;text-align:center;margin-bottom:4px;">🧮</div>
+              <div style="font-size:8px;font-weight:700;color:#1e3a5f;">Calculator</div>
+              <div style="font-size:7.5px;color:#6b7280;">₹400 · Sale</div>
+            </div>
+            <div style="background:#fff;border:1px solid #dbeafe;border-radius:8px;padding:8px;box-shadow:0 2px 6px rgba(0,0,0,.04);">
+              <div style="font-size:16px;text-align:center;margin-bottom:4px;">🎧</div>
+              <div style="font-size:8px;font-weight:700;color:#1e3a5f;">Headphones</div>
+              <div style="font-size:7.5px;color:#6b7280;">₹80/mo · Rent</div>
+            </div>
+          </div>
+          <!-- notification chip -->
+          <div style="position:absolute;top:12px;right:12px;background:#fff;border:1px solid #dbeafe;border-radius:6px;padding:4px 8px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;align-items:center;gap:5px;">
+            <span style="font-size:10px;">🔔</span>
+            <div>
+              <div style="font-size:8px;font-weight:700;color:#1e3a5f;">New Listing</div>
+              <div style="font-size:7px;color:#6b7280;">Lab coat · ₹120</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-eye"><div class="p-dot" style="background:var(--blue);box-shadow:0 0 0 3px var(--blue-l);"></div>Project 03</div>
+        <div class="pt">CampusCart</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;background:rgba(217,119,6,0.07);border:1px solid rgba(217,119,6,0.18);border-radius:6px;font-size:11.5px;font-weight:600;color:var(--amber);margin-bottom:12px;">
+          🚧 In Development
+        </div>
+        <p class="pd">A <strong style="color:var(--ink2)">campus marketplace</strong> built for students within the same university. Students can <strong style="color:var(--ink2)">buy, sell, and rent</strong> items like textbooks, electronics, lab equipment, and more — all within their campus community. Eliminates overpriced alternatives and reduces waste.</p>
+        <div class="ptags">
+          <span class="ptag t-b">React</span>
+          <span class="ptag t-b">JavaScript</span>
+          <span class="ptag t-g">Node.js</span>
+          <span class="ptag t-k">MongoDB</span>
+          <span class="ptag t-k">Express</span>
+        </div>
+        <div class="pl">
+          <a href="https://github.com/Abhishek-Mamgai" target="_blank" class="plk"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+          <a href="#" class="plk" style="opacity:.5;pointer-events:none;">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Coming soon
+          </a>
+        </div>
+      </div>
+
+      <!-- P4: Edge-Based Accident Detection -->
+      <div class="pc rv d3">
+        <!-- Accident Detection mini mockup -->
+        <div style="background:linear-gradient(135deg,#fef2f2 0%,#fde8e8 100%);border-radius:var(--r12);padding:20px;margin-bottom:22px;border:1px solid rgba(239,68,68,0.12);position:relative;overflow:hidden;">
+          <!-- Top bar -->
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div style="width:22px;height:22px;background:#ef4444;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:10px;">🚨</div>
+              <span style="font-size:11px;font-weight:800;color:#7f1d1d;letter-spacing:-.2px;">AcciDetect</span>
+            </div>
+            <div style="padding:4px 10px;background:#ef4444;border-radius:99px;font-size:9px;font-weight:700;color:#fff;">Edge AI</div>
+          </div>
+          <!-- SVG scene: road with detection overlay -->
+          <svg viewBox="0 0 240 100" fill="none" style="width:100%;border-radius:6px;overflow:hidden;">
+            <!-- road background -->
+            <rect width="240" height="100" fill="#1a1a2e"/>
+            <!-- road lane lines -->
+            <line x1="0" y1="60" x2="240" y2="60" stroke="#333" stroke-width="0.5"/>
+            <line x1="20" y1="50" x2="50" y2="50" stroke="#fff" stroke-width="1" stroke-dasharray="4,6" opacity=".4"/>
+            <line x1="70" y1="50" x2="100" y2="50" stroke="#fff" stroke-width="1" stroke-dasharray="4,6" opacity=".4"/>
+            <line x1="120" y1="50" x2="150" y2="50" stroke="#fff" stroke-width="1" stroke-dasharray="4,6" opacity=".4"/>
+            <line x1="170" y1="50" x2="200" y2="50" stroke="#fff" stroke-width="1" stroke-dasharray="4,6" opacity=".4"/>
+            <!-- vehicle 1 (bounding box) -->
+            <rect x="55" y="30" width="40" height="25" rx="2" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+            <rect x="55" y="24" width="36" height="8" rx="1" fill="rgba(239,68,68,0.8)"/>
+            <text x="58" y="30.5" font-size="5.5" fill="#fff" font-weight="700" font-family="system-ui">CAR — 96%</text>
+            <!-- car body -->
+            <rect x="60" y="38" width="30" height="12" rx="3" fill="#4a90d9" opacity=".7"/>
+            <rect x="64" y="35" width="22" height="8" rx="2" fill="#5ba3ec" opacity=".6"/>
+            <!-- vehicle 2 -->
+            <rect x="140" y="35" width="38" height="22" rx="2" fill="none" stroke="#22c55e" stroke-width="1.5"/>
+            <rect x="140" y="29" width="30" height="8" rx="1" fill="rgba(34,197,94,0.8)"/>
+            <text x="143" y="35.5" font-size="5.5" fill="#fff" font-weight="700" font-family="system-ui">TRUCK — 91%</text>
+            <!-- truck body -->
+            <rect x="145" y="40" width="28" height="14" rx="2" fill="#6b7280" opacity=".6"/>
+            <rect x="148" y="37" width="12" height="8" rx="2" fill="#9ca3af" opacity=".5"/>
+            <!-- collision zone -->
+            <circle cx="115" cy="45" r="16" fill="none" stroke="#ef4444" stroke-width="1" stroke-dasharray="3,3" opacity=".7">
+              <animate attributeName="r" values="14;18;14" dur="1.5s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values=".7;.2;.7" dur="1.5s" repeatCount="indefinite"/>
+            </circle>
+            <!-- alert icon -->
+            <text x="111" y="48" font-size="10" fill="#ef4444" opacity=".9">⚠</text>
+            <!-- status bar -->
+            <rect x="6" y="80" width="60" height="14" rx="2" fill="rgba(239,68,68,0.2)" stroke="rgba(239,68,68,0.4)" stroke-width="0.5"/>
+            <text x="10" y="89" font-size="5" fill="#fca5a5" font-weight="700" font-family="monospace">⚡ ALERT ACTIVE</text>
+            <!-- FPS badge -->
+            <text x="195" y="90" font-size="5" fill="rgba(255,255,255,0.35)" font-family="monospace">30 FPS</text>
+          </svg>
+          <!-- notification chip -->
+          <div style="position:absolute;top:12px;right:12px;background:#fff;border:1px solid #fecaca;border-radius:6px;padding:4px 8px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;align-items:center;gap:5px;">
+            <div style="width:6px;height:6px;border-radius:50%;background:#ef4444;animation:recPulse 1s infinite;"></div>
+            <div>
+              <div style="font-size:8px;font-weight:700;color:#7f1d1d;">Edge Processing</div>
+              <div style="font-size:7px;color:#6b7280;">Low latency · Real-time</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-eye"><div class="p-dot" style="background:#ef4444;box-shadow:0 0 0 3px rgba(239,68,68,.1);"></div>Project 04</div>
+        <div class="pt">Edge-Based Accident Detection</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;background:rgba(217,119,6,0.07);border:1px solid rgba(217,119,6,0.18);border-radius:6px;font-size:11.5px;font-weight:600;color:var(--amber);margin-bottom:12px;">
+          🚧 In Development
+        </div>
+        <p class="pd">An <strong style="color:var(--ink2)">edge-computing powered</strong> accident detection system that analyzes live video feeds to detect collisions and near-miss incidents in <strong style="color:var(--ink2)">real-time</strong>. Runs inference on edge devices for low-latency alerts, enabling faster emergency response and smarter traffic monitoring.</p>
+        <div class="ptags">
+          <span class="ptag t-g">Python</span>
+          <span class="ptag t-v">YOLOv8</span>
+          <span class="ptag t-v">OpenCV</span>
+          <span class="ptag t-g">TensorFlow Lite</span>
+          <span class="ptag t-k">Edge Computing</span>
+        </div>
+        <div class="pl">
+          <a href="https://github.com/Abhishek-Mamgai" target="_blank" class="plk"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+          <a href="#" class="plk" style="opacity:.5;pointer-events:none;">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Coming soon
+          </a>
+        </div>
+      </div>
+
+      <!-- P5: Global Health & Longevity Analytics -->
+      <div class="pc rv d1">
+        <!-- Life Expectancy mini mockup -->
+        <div style="background:linear-gradient(135deg,#ecfeff 0%,#e0f2fe 100%);border-radius:var(--r12);padding:20px;margin-bottom:22px;border:1px solid rgba(6,182,212,0.12);position:relative;overflow:hidden;">
+          <!-- Top bar -->
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;gap:6px;">
+              <div style="width:22px;height:22px;background:#0891b2;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:10px;">🌍</div>
+              <span style="font-size:11px;font-weight:800;color:#164e63;letter-spacing:-.2px;">LifeExpectancy</span>
+            </div>
+            <div style="padding:4px 10px;background:#0891b2;border-radius:99px;font-size:9px;font-weight:700;color:#fff;">193 Countries</div>
+          </div>
+          <!-- SVG chart mockup -->
+          <svg viewBox="0 0 240 110" fill="none" style="width:100%;border-radius:6px;overflow:hidden;">
+            <!-- background -->
+            <rect width="240" height="110" rx="4" fill="#f0fdfa"/>
+            <!-- grid lines -->
+            <line x1="30" y1="20" x2="230" y2="20" stroke="#99f6e4" stroke-width="0.5" stroke-dasharray="3,3"/>
+            <line x1="30" y1="40" x2="230" y2="40" stroke="#99f6e4" stroke-width="0.5" stroke-dasharray="3,3"/>
+            <line x1="30" y1="60" x2="230" y2="60" stroke="#99f6e4" stroke-width="0.5" stroke-dasharray="3,3"/>
+            <line x1="30" y1="80" x2="230" y2="80" stroke="#99f6e4" stroke-width="0.5" stroke-dasharray="3,3"/>
+            <!-- axis -->
+            <line x1="30" y1="90" x2="230" y2="90" stroke="#0e7490" stroke-width="0.8"/>
+            <line x1="30" y1="20" x2="30" y2="90" stroke="#0e7490" stroke-width="0.8"/>
+            <!-- Y-axis labels -->
+            <text x="10" y="23" font-size="5" fill="#6b7280" font-family="monospace">100</text>
+            <text x="14" y="43" font-size="5" fill="#6b7280" font-family="monospace">75</text>
+            <text x="14" y="63" font-size="5" fill="#6b7280" font-family="monospace">50</text>
+            <text x="14" y="83" font-size="5" fill="#6b7280" font-family="monospace">25</text>
+            <!-- Model comparison bars — XGBoost -->
+            <rect x="50" y="24" width="18" height="66" rx="2" fill="url(#xgb)" opacity=".85"/>
+            <text x="53" y="100" font-size="5" fill="#164e63" font-weight="700" font-family="system-ui">XGB</text>
+            <text x="52" y="21" font-size="5" fill="#0891b2" font-weight="700" font-family="monospace">96%</text>
+            <!-- Random Forest -->
+            <rect x="90" y="28" width="18" height="62" rx="2" fill="url(#rf)" opacity=".85"/>
+            <text x="96" y="100" font-size="5" fill="#164e63" font-weight="700" font-family="system-ui">RF</text>
+            <text x="93" y="25" font-size="5" fill="#059669" font-weight="700" font-family="monospace">93%</text>
+            <!-- Linear Regression -->
+            <rect x="130" y="36" width="18" height="54" rx="2" fill="url(#lr)" opacity=".85"/>
+            <text x="134" y="100" font-size="5" fill="#164e63" font-weight="700" font-family="system-ui">LR</text>
+            <text x="133" y="33" font-size="5" fill="#7c3aed" font-weight="700" font-family="monospace">82%</text>
+            <!-- Scatter dots (life expectancy predictions) -->
+            <circle cx="175" cy="30" r="2.5" fill="#0891b2" opacity=".6"/>
+            <circle cx="182" cy="35" r="2" fill="#0891b2" opacity=".5"/>
+            <circle cx="190" cy="28" r="2.5" fill="#0891b2" opacity=".6"/>
+            <circle cx="198" cy="42" r="2" fill="#0891b2" opacity=".4"/>
+            <circle cx="205" cy="32" r="2.5" fill="#0891b2" opacity=".6"/>
+            <circle cx="212" cy="50" r="2" fill="#0891b2" opacity=".4"/>
+            <circle cx="220" cy="38" r="2.5" fill="#0891b2" opacity=".5"/>
+            <circle cx="178" cy="55" r="2" fill="#ef4444" opacity=".4"/>
+            <circle cx="195" cy="65" r="2" fill="#ef4444" opacity=".4"/>
+            <circle cx="215" cy="58" r="2" fill="#ef4444" opacity=".3"/>
+            <!-- trend line -->
+            <path d="M172 52 Q195 30 225 35" stroke="#0891b2" stroke-width="1.2" stroke-dasharray="3,2" opacity=".6"/>
+            <!-- animated highlight pulse on best model -->
+            <circle cx="59" cy="24" r="4" fill="none" stroke="#0891b2" stroke-width="0.8" opacity=".5">
+              <animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values=".5;0;.5" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <!-- gradients -->
+            <defs>
+              <linearGradient id="xgb" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#06b6d4"/>
+                <stop offset="100%" stop-color="#0891b2"/>
+              </linearGradient>
+              <linearGradient id="rf" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#34d399"/>
+                <stop offset="100%" stop-color="#059669"/>
+              </linearGradient>
+              <linearGradient id="lr" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#7c3aed"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <!-- notification chip -->
+          <div style="position:absolute;top:12px;right:12px;background:#fff;border:1px solid #a5f3fc;border-radius:6px;padding:4px 8px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;align-items:center;gap:5px;">
+            <span style="font-size:10px;">📊</span>
+            <div>
+              <div style="font-size:8px;font-weight:700;color:#164e63;">R² Score</div>
+              <div style="font-size:7px;color:#6b7280;">Best: 0.96 · XGBoost</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-eye"><div class="p-dot" style="background:#0891b2;box-shadow:0 0 0 3px rgba(8,145,178,.1);"></div>Project 05</div>
+        <div class="pt">Global Health & Longevity Analytics</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;background:rgba(8,145,178,0.07);border:1px solid rgba(8,145,178,0.18);border-radius:6px;font-size:11.5px;font-weight:600;color:#0891b2;margin-bottom:12px;">
+          🧪 ML · Regression Analysis
+        </div>
+        <p class="pd">A performance benchmarking <strong style="color:var(--ink2)">"Bake-Off"</strong> study analyzing key socio-economic and health parameters — like <strong style="color:var(--ink2)">GDP, HIV/AIDS prevalence, and schooling</strong> — that impact human longevity. Compares three distinct regression approaches (<strong style="color:var(--ink2)">XGBoost, Random Forest, Linear Regression</strong>) to find the most accurate model for predicting life expectancy across <strong style="color:var(--ink2)">193 countries</strong>.</p>
+        <div class="ptags">
+          <span class="ptag t-g">Python</span>
+          <span class="ptag t-g">XGBoost</span>
+          <span class="ptag t-g">Random Forest</span>
+          <span class="ptag t-g">Scikit-Learn</span>
+          <span class="ptag t-k">Pandas</span>
+          <span class="ptag t-v">Matplotlib</span>
+          <span class="ptag t-k">GridSearchCV</span>
+        </div>
+        <div class="pl">
+          <a href="https://github.com/Abhishek-Mamgai" target="_blank" class="plk"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── HACKATHONS ─── -->
+<section id="hackathons" class="S">
+  <div class="W">
+    <div class="eyebrow rv">competitions</div>
+    <h2 class="sh rv">Hackathons &amp; Events</h2>
+    <p class="sp rv">Pushing boundaries, solving problems, and building under pressure.</p>
+
+    <div class="pgrid" style="gap:24px;">
+
+      <!-- H1 -->
+      <div class="pc rv d1" style="padding: 30px;">
+        <div class="p-eye" style="margin-bottom:10px;"><div class="p-dot" style="background:#0ea5e9;box-shadow:0 0 0 3px rgba(14,165,233,.1);"></div>SIH 2025</div>
+        <div class="pt" style="font-size:22px;margin-bottom:8px;">Smart India Hackathon 2025</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:5px 12px;background:rgba(22,163,74,0.07);border:1px solid rgba(22,163,74,0.18);border-radius:6px;font-size:12px;font-weight:600;color:var(--green);margin-bottom:16px;">
+          ✓ Qualified University Round
+        </div>
+        <p class="pd" style="margin-bottom:0;max-width:none;">Participated in the internal university qualifiers for the highly competitive Smart India Hackathon. Successfully cleared the intense initial university selection phase, demonstrating strong problem-solving and rapid prototyping skills before bowing out in the subsequent stages.</p>
+      </div>
+
+      <!-- H2 -->
+      <div class="pc rv d2" style="padding: 30px;">
+        <div class="p-eye" style="margin-bottom:10px;"><div class="p-dot" style="background:#f43f5e;box-shadow:0 0 0 3px rgba(244,63,94,.1);"></div>Devcation 2026</div>
+        <div class="pt" style="font-size:22px;margin-bottom:8px;">Devcation Delhi 2026</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:5px 12px;background:var(--blue-l);border:1px solid var(--blue-b);border-radius:6px;font-size:12px;font-weight:600;color:var(--blue);margin-bottom:16px;">
+          🏅 Certificate of Participation
+        </div>
+        <p class="pd" style="margin-bottom:0;max-width:none;">Competed in Devcation Delhi 2026, a premier hackathon organized collaboratively by <strong style="color:var(--ink2)">Google Developer Groups on Campus (IGDTUW)</strong> and <strong style="color:var(--ink2)">IIT Delhi</strong>. Collaborated with developers from across the region to innovate and build impactful solutions in a fast-paced environment.</p>
+      </div>
+
+      <!-- H3 -->
+      <div class="pc rv d3" style="padding: 30px;">
+        <div class="p-eye" style="margin-bottom:10px;"><div class="p-dot" style="background:#8b5cf6;box-shadow:0 0 0 3px rgba(139,92,246,.1);"></div>Offgrid</div>
+        <div class="pt" style="font-size:22px;margin-bottom:8px;">Offgrid Hackathon — Pune</div>
+        <div style="display:inline-flex;align-items:center;gap:5px;padding:5px 12px;background:rgba(139,92,246,0.07);border:1px solid rgba(139,92,246,0.18);border-radius:6px;font-size:12px;font-weight:600;color:#7c3aed;margin-bottom:16px;">
+          ⭐ Top 50 Selection
+        </div>
+        <p class="pd" style="margin-bottom:0;max-width:none;">Competed in the initial phase of the Offgrid Hackathon hosted at <strong style="color:var(--ink2)">DY Patil University, Pune</strong>. Successfully stood out among numerous applicants, earning a spot in the prestigious <strong style="color:var(--ink2)">Top 50</strong> selection for the offline finals (though ultimately unable to attend the onsite event due to logistical constraints).</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONNECT ─── -->
+<section id="connect" class="S alt">
+  <div class="W">
+    <div class="connect-grid">
+      
+      <div class="connect-info">
+        <div class="eyebrow rv">connect</div>
+        <h2 class="sh rv">Find me online</h2>
+        <p class="sp rv">All links are real and ready — just click.</p>
+
+        <div class="sg stagger">
+          <a href="https://www.linkedin.com/in/abhishek-mamgai-4266a031b" target="_blank" class="sc li">
+            <div class="si li">
+              <svg viewBox="0 0 24 24" fill="#0A66C2"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="sn2">LinkedIn</div>
+            <div class="sh2">linkedin.com/in/abhishek-mamgai-4266a031b</div>
+            <div class="sa">Connect <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+          </a>
+
+          <a href="https://github.com/Abhishek-Mamgai" target="_blank" class="sc gh">
+            <div class="si gh">
+              <svg viewBox="0 0 24 24" fill="#111110"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.1.82-.26.82-.58v-2c-3.34.72-4.04-1.6-4.04-1.6-.54-1.38-1.33-1.75-1.33-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.83 1.23 1.83 1.23 1.06 1.82 2.79 1.29 3.47.99.1-.77.41-1.3.75-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.83.57C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div class="sn2">GitHub</div>
+            <div class="sh2">github.com/Abhishek-Mamgai</div>
+            <div class="sa">View repos <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+          </a>
+
+          <a href="https://leetcode.com/u/Abhishek_Mamgai" target="_blank" class="sc lc">
+            <div class="si lc">
+              <svg viewBox="0 0 24 24" fill="#FFA116"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+            </div>
+            <div class="sn2">LeetCode</div>
+            <div class="sh2">leetcode.com/u/Abhishek_Mamgai</div>
+            <div class="sa">View solutions <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+          </a>
+        </div>
+      </div>
+
+      <div class="connect-form rv d2">
+        <div class="f-card">
+          <form id="contact-form">
+            <input type="hidden" name="access_key" value="b13b0ba3-552e-4660-8e24-2f2a92c1c74b">
+            
+            <div class="f-row">
+              <div class="f-group">
+                <label>Name</label>
+                <input type="text" name="name" placeholder="Abhishek Mamgai" required>
+              </div>
+            </div>
+
+            <div class="f-row">
+              <div class="f-group">
+                <label>Email Address</label>
+                <input type="email" name="email" placeholder="hello@example.com" required>
+              </div>
+            </div>
+
+            <div class="f-group">
+              <label>Message</label>
+              <textarea name="message" placeholder="Hey Abhishek, let's build something together..." required></textarea>
+            </div>
+
+            <button type="submit" id="submit-btn" class="f-btn">
+              <span>Send Message</span>
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+
+          <div id="form-success" class="f-success">
+            <div class="f-check">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h3>Message Sent!</h3>
+            <p>Thanks for reaching out. I'll get back to you soon.</p>
+            <button onclick="resetForm()" class="f-reset">Send another</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="W">
+    <div class="fi" style="justify-content: center;">
+      <div class="fl" style="text-align: center;"><strong>Abhishek Mamgai</strong> · B.Tech CSE (AI/ML) · Manav Rachna University · 2028</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
